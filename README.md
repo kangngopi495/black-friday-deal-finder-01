@@ -18,8 +18,8 @@ the price was checked, and the source that showed the price.
 Not every Black Friday sticker is a real saving, so every deal carries a
 verdict with one line of evidence:
 
-- **Real Deal** (37 deals) — a new low or a cut far below the usual price.
-- **Strong Deal** (35 deals) — a big, credible cut worth acting on.
+- **Real Deal** (38 deals) — a new low or a cut far below the usual price.
+- **Strong Deal** (36 deals) — a big, credible cut worth acting on.
 - **Routine Sale** (3 deals) — a small cut, or a discount measured off a list
   price that was raised first. The "Only genuine deals" switch hides these.
 
