@@ -1,0 +1,79 @@
+/* DealHound: warm charcoal, amber and cream. Original design, system fonts only. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #17140f;
+  color: #f3ede2;
+  line-height: 1.45;
+}
+a { color: #ffb62e; }
+.site-header { background: #241c10; border-bottom: 4px solid #ffb62e; padding: 18px 20px 0; }
+.header-inner { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: space-between; }
+.brand { display: flex; gap: 12px; align-items: center; }
+.brand-mark { font-size: 44px; line-height: 1; }
+.brand h1 { margin: 0; font-size: 40px; letter-spacing: -1px; color: #ffb62e; }
+.tagline { margin: 2px 0 0; color: #d8cdb8; font-size: 15px; }
+.header-note { margin: 0 0 8px; color: #e8d9b0; font-weight: 600; font-size: 14px; }
+.stats-bar { max-width: 1180px; margin: 14px auto 0; display: flex; flex-wrap: wrap; gap: 10px 26px; padding: 12px 4px 14px; border-top: 1px solid #4a3d24; font-size: 15px; }
+.stats-bar strong { color: #ffb62e; font-size: 19px; }
+main { max-width: 1180px; margin: 0 auto; padding: 18px 20px 30px; }
+.controls { background: #241c10; border: 1px solid #4a3d24; border-radius: 12px; padding: 16px; }
+.search-label { display: block; font-weight: 700; font-size: 14px; }
+#search-box { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; font-size: 17px; border-radius: 8px; border: 1px solid #6b5a35; background: #fffaf0; color: #17140f; }
+.control-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; align-items: flex-end; }
+.control-row label { font-weight: 700; font-size: 13px; color: #d8cdb8; }
+.control-row select { display: block; margin-top: 5px; padding: 9px 10px; font-size: 15px; border-radius: 8px; border: 1px solid #6b5a35; background: #fffaf0; color: #17140f; }
+.genuine-label { display: flex; align-items: center; gap: 8px; padding-bottom: 8px; font-size: 15px; color: #f3ede2; }
+.genuine-label input { width: 20px; height: 20px; accent-color: #ffb62e; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.cat-chip { padding: 7px 13px; border-radius: 999px; border: 1px solid #6b5a35; background: transparent; color: #f3ede2; font-size: 14px; cursor: pointer; }
+.cat-chip.active { background: #ffb62e; color: #17140f; border-color: #ffb62e; font-weight: 700; }
+.result-line { color: #d8cdb8; font-size: 14px; margin: 16px 2px 12px; }
+.deal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 14px; }
+.card { background: #fffaf0; color: #17140f; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 7px; border-top: 5px solid #ffb62e; }
+.card-top { display: flex; justify-content: space-between; gap: 8px; }
+.store-badge { background: #17140f; color: #ffb62e; font-weight: 800; font-size: 12px; padding: 3px 8px; border-radius: 6px; }
+.cat-badge { background: #e9ddc2; color: #4a3d24; font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+.card-name { margin: 0; font-size: 16px; line-height: 1.3; }
+.price-row { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap; }
+.price-row .sale { font-size: 26px; font-weight: 900; color: #0c6b3a; }
+.price-row.big .sale { font-size: 34px; }
+.price-row .usual { font-size: 15px; color: #6b5a35; text-decoration: line-through; }
+.off-badge { background: #c22727; color: #fff; font-weight: 800; font-size: 14px; padding: 2px 8px; border-radius: 6px; }
+.save-line { margin: 0; font-size: 13px; color: #4a3d24; font-weight: 700; }
+.verdict { margin: 0; font-weight: 800; font-size: 14px; padding: 5px 9px; border-radius: 7px; display: inline-block; }
+.verdict-real { background: #0c6b3a; color: #fff; }
+.verdict-strong { background: #ffb62e; color: #17140f; }
+.verdict-routine { background: #e5e0d3; color: #4a3d24; }
+.evidence { margin: 0; font-size: 13.5px; color: #3d3423; }
+.code-line { margin: 0; font-size: 13px; font-weight: 700; color: #7a4d00; }
+.checked-line { margin: 0; font-size: 12px; color: #6b5a35; }
+.card-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
+.shop-btn { flex: 1; text-align: center; background: #ffb62e; color: #17140f; font-weight: 800; text-decoration: none; padding: 10px 8px; border-radius: 8px; font-size: 14px; }
+.shop-btn.big { display: inline-block; padding: 12px 20px; margin-top: 10px; }
+.detail-btn { text-align: center; border: 1px solid #6b5a35; color: #17140f; font-weight: 700; text-decoration: none; padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+.empty-note { background: #fffaf0; color: #17140f; padding: 20px; border-radius: 12px; }
+.verdict-key { margin-top: 26px; background: #241c10; border: 1px solid #4a3d24; border-radius: 12px; padding: 16px 20px; }
+.verdict-key h2 { margin: 0 0 10px; font-size: 19px; color: #ffb62e; }
+.verdict-key ul { margin: 0 0 10px; padding-left: 20px; }
+.verdict-key li { margin-bottom: 7px; }
+.verdict-key p { color: #d8cdb8; font-size: 14px; }
+.detail-card { background: #fffaf0; color: #17140f; border-radius: 12px; padding: 20px; border-top: 5px solid #ffb62e; }
+.detail-card h2 { margin: 10px 0 12px; font-size: 24px; }
+.back-link { display: inline-block; margin-bottom: 12px; font-weight: 700; }
+.how-note { font-size: 13.5px; color: #4a3d24; }
+.compare-table { width: 100%; border-collapse: collapse; margin-top: 18px; background: #fffaf0; color: #17140f; border-radius: 10px; overflow: hidden; }
+.compare-table th, .compare-table td { padding: 10px 12px; border-bottom: 1px solid #e9ddc2; text-align: left; font-size: 14px; }
+.compare-table th { background: #241c10; color: #ffb62e; }
+.compare-note { font-size: 13px; color: #d8cdb8; }
+#deal-detail h3 { color: #ffb62e; margin: 22px 0 0; }
+.site-footer { max-width: 1180px; margin: 0 auto; padding: 0 20px 30px; color: #9c8f74; font-size: 13px; }
+@media (max-width: 640px) {
+  .brand h1 { font-size: 32px; }
+  .brand-mark { font-size: 34px; }
+  .deal-grid { grid-template-columns: 1fr; }
+  main { padding: 14px 12px 24px; }
+  .control-row { flex-direction: column; align-items: stretch; }
+  .control-row select { width: 100%; }
+}

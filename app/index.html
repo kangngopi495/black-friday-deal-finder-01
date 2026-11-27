@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder: 77 Verified Deals, 8 Stores, 6 Categories</title>
+<meta name="description" content="DealHound finds real Black Friday and Cyber Monday deals. 77 deals checked live on 27 Nov 2026 across 8 stores and 6 categories, each with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">&#128054;</span>
+      <div>
+        <h1>DealHound</h1>
+        <p class="tagline">Sniffs out the real Black Friday deals — and calls out the fake ones.</p>
+      </div>
+    </div>
+    <p class="header-note">Black Friday &amp; Cyber Monday 2026 &middot; Every price checked live on 27 Nov 2026</p>
+  </div>
+  <div class="stats-bar" id="stats-bar" aria-label="Deal counts"></div>
+</header>
+
+<main>
+  <section id="list-view">
+    <div class="controls" aria-label="Search and filter deals">
+      <label class="search-label">Search deals
+        <input id="search-box" type="search" placeholder="Try: headphones, Dyson, LEGO, TV&hellip;" autocomplete="off">
+      </label>
+      <div class="control-row">
+        <label>Store
+          <select id="store-select">
+            <option value="All">All stores</option>
+          </select>
+        </label>
+        <label>Minimum discount
+          <select id="discount-select">
+            <option value="0">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="30">30% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort-select">
+            <option value="score">Best deal score</option>
+            <option value="discount">Biggest discount</option>
+            <option value="price">Lowest price</option>
+            <option value="savings">Biggest saving</option>
+          </select>
+        </label>
+        <label class="genuine-label"><input id="genuine-toggle" type="checkbox"> Only genuine deals</label>
+      </div>
+      <div class="chip-row" id="category-chips" aria-label="Filter by category"></div>
+    </div>
+
+    <p class="result-line"><span id="result-count">Loading deals&hellip;</span> &middot; <span id="sort-label">Sorted by best deal score.</span> Discounts are computed from the two prices shown.</p>
+    <div class="deal-grid" id="deal-grid"></div>
+
+    <section class="verdict-key" aria-label="How the verdicts work">
+      <h2>How DealHound judges a deal</h2>
+      <ul>
+        <li><span class="verdict verdict-real">Real Deal</span> — a new low or a cut far below the usual price, with the evidence on the card.</li>
+        <li><span class="verdict verdict-strong">Strong Deal</span> — a big, credible cut worth acting on.</li>
+        <li><span class="verdict verdict-routine">Routine Sale</span> — a small cut, or a discount measured off a list price that was raised first.</li>
+      </ul>
+      <p>Every price was read live on 27 Nov 2026 at the store named on the card, or in a deals roundup that names that store. The store link opens that store's listing for the exact product. Prices move fast on Black Friday — always confirm at checkout.</p>
+    </section>
+  </section>
+
+  <section id="deal-detail" hidden></section>
+</main>
+
+<footer class="site-footer">
+  <p>DealHound is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Newegg, B&amp;H Photo, Dell, or Costco, and it copies no store's branding, text, or images. Store names appear only to say where a deal was found.</p>
+  <p>All 77 deals were found and price-checked by the builder on 27 Nov 2026. Sources: Tom's Guide, Popular Science, CNN Underscored, Product Bible, 9to5Toys, DealNews, PC Guide, WalletHub, Imaging Resource, Daily Camera News, FlashDealFeed, TopSave, The Sun Report, TechResearch, BeeBulletin, 9to5Google, Clark Deals, SavingArena, RetailShout, BuzzFeed, Daily Fox News.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="verdicts.js"></script>
+<script src="filters.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
